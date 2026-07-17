@@ -1,0 +1,9 @@
+username,full_name,email,role,team_name,password
+john.doe,Nguyen Van An,john@company.com,employee,Dev Team,Pass@123
+jane.smith,Tran Thi Bich,jane@company.com,team_leader,Dev Team,Pass@123
+bob.jones,Le Van Cuong,bob@company.com,manager,Dev Team,Pass@123
+alice.wong,Pham Thi Dung,alice@company.com,employee,QA Team,Pass@123
+mike.chen,Hoang Van Minh,mike@company.com,team_leader,QA Team,Pass@123
+sarah.johnson,Vu Thi Hoa,sarah@company.com,employee,Marketing,Pass@123
+david.kim,Nguyen Thanh Dat,david@company.com,employee,Dev Team,Pass@123
+emily.brown,Tran Phuong Linh,emily@company.com,employee,QA Team,Pass@123

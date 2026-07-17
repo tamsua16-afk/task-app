@@ -1,0 +1,21 @@
+username,full_name,email,role,team_name,password
+nguyen.van.an,Nguyễn Văn An,nguyen.van.an@company.com,manager,Dev Team,Pass@123
+tran.thi.bich,Trần Thị Bích,tran.thi.bich@company.com,team_leader,Dev Team,Pass@123
+le.van.cuong,Lê Văn Cường,le.van.cuong@company.com,employee,Dev Team,Pass@123
+pham.thi.dung,Phạm Thị Dung,pham.thi.dung@company.com,employee,Dev Team,Pass@123
+hoang.van.em,Hoàng Văn Em,hoang.van.em@company.com,employee,Dev Team,Pass@123
+vu.thi.phuong,Vũ Thị Phương,vu.thi.phuong@company.com,employee,Dev Team,Pass@123
+do.van.giang,Đỗ Văn Giang,do.van.giang@company.com,employee,Dev Team,Pass@123
+bui.thi.hoa,Bùi Thị Hoa,bui.thi.hoa@company.com,team_leader,QA Team,Pass@123
+ngo.van.hung,Ngô Văn Hùng,ngo.van.hung@company.com,employee,QA Team,Pass@123
+dinh.thi.lan,Đinh Thị Lan,dinh.thi.lan@company.com,employee,QA Team,Pass@123
+dang.van.minh,Đặng Văn Minh,dang.van.minh@company.com,employee,QA Team,Pass@123
+nguyen.thi.nga,Nguyễn Thị Nga,nguyen.thi.nga@company.com,employee,QA Team,Pass@123
+tran.van.phuc,Trần Văn Phúc,tran.van.phuc@company.com,team_leader,Marketing,Pass@123
+le.thi.quynh,Lê Thị Quỳnh,le.thi.quynh@company.com,employee,Marketing,Pass@123
+pham.van.son,Phạm Văn Sơn,pham.van.son@company.com,employee,Marketing,Pass@123
+hoang.thi.thu,Hoàng Thị Thu,hoang.thi.thu@company.com,employee,Marketing,Pass@123
+vu.van.tuan,Vũ Văn Tuấn,vu.van.tuan@company.com,team_leader,HR,Pass@123
+do.thi.uyen,Đỗ Thị Uyên,do.thi.uyen@company.com,employee,HR,Pass@123
+bui.van.viet,Bùi Văn Việt,bui.van.viet@company.com,employee,HR,Pass@123
+ngo.thi.xuan,Ngô Thị Xuân,ngo.thi.xuan@company.com,employee,HR,Pass@123
